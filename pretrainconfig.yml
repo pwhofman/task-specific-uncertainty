@@ -1,0 +1,7 @@
+data: "imagenet"
+num_classes: 1000
+validate: True
+bs: 128
+portion: 1.0
+base: "efficientnet"
+unc: "dropout"

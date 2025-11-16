@@ -1,0 +1,72 @@
+mnist:
+  iterations: 50
+  epochs: 50
+  lr: 0.01
+  bs: 128
+  base: 'fcnet'
+  init_samples: 200
+  samples: 200
+  classes: 10
+fmnist:
+  iterations: 50
+  epochs: 50
+  lr: 0.01
+  bs: 128
+  base: 'fcnet'
+  init_samples: 500
+  samples: 500
+  classes: 10
+bloodmnist:
+  iterations: 50
+  epochs: 100
+  lr: 0.001
+  bs: 128
+  base: 'cnn'
+  init_samples: 200
+  samples: 200
+  classes: 8
+pathmnist:
+  iterations: 50
+  epochs: 100
+  lr: 0.001
+  bs: 128
+  base: 'cnn'
+  init_samples: 1000
+  samples: 1000
+  classes: 9
+octmnist:
+  iterations: 50
+  epochs: 100
+  lr: 0.01
+  bs: 128
+  base: 'fcnet'
+  init_samples: 1500
+  samples: 1500
+  classes: 4
+organcmnist:
+  iterations: 50
+  epochs: 50
+  lr: 0.01
+  bs: 128
+  base: 'fcnet'
+  init_samples: 200
+  samples: 200
+  classes: 11
+retinamnist:
+  iterations: 50
+  epochs: 50
+  lr: 0.01
+  bs: 128
+  base: 'cnn'
+  init_samples: 20
+  samples: 20
+  classes: 5
+tissuemnist:
+  iterations: 50
+  epochs: 50
+  lr: 0.01
+  bs: 128
+  base: 'fcnet'
+  init_samples: 500
+  samples: 500
+  classes: 8
